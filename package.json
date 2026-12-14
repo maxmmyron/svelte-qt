@@ -1,0 +1,16 @@
+{
+  "name": "svelte-qt-spike",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node dev.mjs",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "chokidar": "4.0.3",
+    "css-tree": "3.2.1",
+    "esbuild": "0.28.2",
+    "svelte": "5.60.2"
+  }
+}
